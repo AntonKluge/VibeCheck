@@ -1,0 +1,14 @@
+{
+  "name": "vibe-check",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": ".."
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["esbenp.prettier-vscode", "dbaeumer.vscode-eslint"]
+    }
+  },
+  "postCreateCommand": "yarn install",
+  "forwardPorts": [3000]
+}

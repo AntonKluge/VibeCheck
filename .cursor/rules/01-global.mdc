@@ -1,0 +1,28 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Global Constraints
+
+## Technology Stack
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript (strict mode)
+- **Styling**: Tailwind CSS v4
+- **Package Manager**: Yarn Berry (v4.9.2)
+- **Database**: Redis for session storage
+- **Real-time**: Socket.IO for live interactions
+- **QR Codes**: qrcode & qr-scanner libraries
+- **Logging**: Winston for structured logging
+- **Linting**: ESLint + Prettier with Husky pre-commit hooks
+
+## Development Rules
+
+1. Use **Next.js 14+ App Router** with **TypeScript** and React Server Components by default.
+2. Prefer **Server Actions** for mutations and data-writes. Place the `"use client"` directive only in files that render interactive UI.
+3. All styling should use **Tailwind CSS** utilities. When a pre-built component is required, import it from **shadcn/ui** via the `@/components/**` alias. **Never** duplicate an existing component – reuse or extend it instead.
+4. New code must compile under **strict TypeScript** and pass linting via **ESLint**. Export explicit types for all public APIs.
+5. The package manager is **Yarn Berry (v4)**. Any CLI snippets or scripts should use `yarn` commands.
+6. Keep AI actions **atomic**: think silently, apply one focused change at a time, and ask a pinpoint question only when truly blocked.
+7. Prefer absolute import aliases (`@/components`, `@/lib`, `@/types`, …) over relative paths.
+8. All code must be **SSR-compatible**. Avoid browser-only APIs in server components and respect edge-runtime constraints where configured.

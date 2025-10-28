@@ -1,0 +1,16 @@
+---
+description: 
+globs: src/app/api/**/*
+alwaysApply: false
+---
+## API Route Guidelines (App Router)
+
+This rule is auto-attached when editing files under `src/app/api/**/route.ts`.
+
+1. All handlers must be **typed** using `NextRequest` / `NextResponse` generics from `next/server`.
+2. Validate all input (path, query, body) with **zod**. Throw `NextResponse.json({error: ...}, { status: 400 })` on validation errors.
+3. Use **Prisma** or the provided `@/lib/db` client for persistence. Do not instantiate database clients inside the handler; import a shared instance.
+4. Do not swallow exceptions—wrap logic in `try/catch` and return meaningful status codes.
+5. For rate-limited endpoints, use `@upstash/ratelimit` helper (`lib/ratelimit.ts`).
+6. Endpoints should be **edge-runtime friendly** where possible. Avoid Node-only APIs unless necessary.
+7. Always export a **single** HTTP method per file (e.g., `POST`). If multiple methods are required, export each as a named function (`GET`, `POST`, `PUT`…).

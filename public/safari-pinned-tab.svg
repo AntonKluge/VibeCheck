@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
+ "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
+ width="512.000000pt" height="512.000000pt" viewBox="0 0 512.000000 512.000000"
+ preserveAspectRatio="xMidYMid meet">
+<metadata>
+Created for VibeCheck app
+</metadata>
+<g transform="translate(0.000000,512.000000) scale(0.100000,-0.100000)"
+fill="#000000" stroke="none">
+<path d="M2300 4600 c-200 -50 -400 -200 -500 -400 l-50 -100 0 -300 0 -300 50
+-100 c100 -200 300 -350 500 -400 l100 -25 h600 l100 25 c200 50 400 200 500
+400 l50 100 0 300 0 300 -50 100 c-100 200 -300 350 -500 400 l-100 25 h-600
+l-100 -25z"/>
+</g>
+</svg> 

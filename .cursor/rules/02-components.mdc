@@ -1,0 +1,17 @@
+---
+description: 
+globs: src/components/**/*
+alwaysApply: false
+---
+## Component Authoring Guidelines
+
+1. Every new UI element should be a **function component** written in **TypeScript** and live under `src/components/` unless it belongs to a co-located route.
+2. Prefer **Server Components**; mark client-side interactive components explicitly with the `"use client"` directive.
+3. Reuse existing components from `@/components` or **shadcn/ui**. Before creating something new, search for an existing solution.
+4. Styling:
+   • Use Tailwind utility classes exclusively; no plain CSS or styled-JSX.
+   • Avoid inline styles except for dynamic CSS variables.
+5. Component props must be declared with an exported `Props` interface. Prefer exact, readonly types and **zod** schemas when data originates from external sources.
+6. Export the component as a **named export** matching the file name (PascalCase).
+7. Group related helper functions below the component in the same file and mark them `/** @internal */` when not intended for public use.
+8. Add minimal unit tests for pure logic in `*.test.tsx` files when complexity grows (>30 LOC of logic).

@@ -1,0 +1,50 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Project Structure
+
+VibeCheck project organization and file placement guidelines.
+
+## Directory Structure
+
+### Root (`/`)
+Config files, build artifacts, static assets
+
+### Source Code (`/src/`)
+
+- `/app/` - Next.js App Router pages & API routes
+  - `page.tsx` - Routes (home, scan, session/[id], session/[id]/host)
+  - `api/` - Server endpoints (sessions, vibes)
+- `/components/` - Reusable React components
+- `/lib/` - Shared utilities (redis, logger, utils)
+- `/types/` - TypeScript type definitions
+
+### Other Directories
+- `/docs/` - Project documentation (design principles, architecture docs)
+- `/public/` - Static assets
+- `/logs/` - Application logs
+- `/scripts/` - Build/utility scripts
+
+## File Placement Rules
+
+- **Pages**: `/src/app/[route]/page.tsx`
+- **API endpoints**: `/src/app/api/[endpoint]/route.ts`
+- **Components**: `/src/components/ComponentName.tsx`
+- **Utilities**: `/src/lib/utilityName.ts`
+- **Types**: `/src/types/index.ts`
+- **Static assets**: `/public/filename.ext`
+- **Documentation**: `/docs/filename.md`
+
+## **IMPORTANT: Maintenance Notice**
+
+🚨 **This structure documentation MUST be updated whenever:**
+- New directories are added to the project
+- File organization patterns change
+- New architectural patterns are introduced
+- Technology stack is modified
+- Naming conventions are updated
+- New development workflows are established
+
+Keep this file current to ensure all team members understand the project organization!
